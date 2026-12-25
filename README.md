@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey all, I'm Saffron186
 
-<!--
-**Saffron186/Saffron186** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer. Make it work, make it right, make it fast.
 
-Here are some ideas to get you started:
+**Spoken languages:** Native French, conversational Czech
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**A few things about me:** QA engineer · R.
+
+**Away from the keyboard:** Loves skateboarding and reading papers. Usually outside when the weather cooperates.
+
+**Toolbox:** `Python & Django` · `Python & pandas` · `SQL` · `Ruby` · `Python & Flask` · `Rust`
+
+**Right now:** Learning Perl and Java; Building an open-source library.
+
+Happy coding!
